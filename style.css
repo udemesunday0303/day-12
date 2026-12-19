@@ -1,0 +1,124 @@
+/* 5-Color Palette Variables */
+:root {
+  --primary: rgb(18, 102, 117);
+  --accent: #f59e0b;
+  --text-dark: #1e293b;
+  --bg-light: #f8fafc;
+  --white: #ffffff;
+}
+
+/* Page Base & Background */
+body {
+  background-image: url("../images/11111.jpg");
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: left;
+  letter-spacing: 0.01em;
+}
+
+/* Headings (Google Font + fallback) */
+h1, h2, h3, h4 {
+  font-family: 'Poppins', sans-serif;
+  color: #ff0911;
+}
+
+/* Header & Footer */
+header, footer {
+  text-align: center;
+  background-color: var(--primary);
+  color: rgb(232, 19, 19);
+  padding: 20px;
+}
+
+/* Hero Section */
+.hero {
+  background-image: url("../images/logo.png");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+/* Keeps hero heading readable white instead of dark maroon */
+.hero h1 {
+  color: var(--white);
+}
+
+/* Element Selectors */
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+p {
+  color: rgb(243, 6, 54);
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: left;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+a {
+  color: #1a365d;
+  text-decoration: none;
+}
+
+/* ID Selector */
+#main-title {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Section Backgrounds & Card Classes */
+.section-light {
+  background-color: var(--bg-light);
+}
+
+.section-white {
+  background-color: var(--white);
+}
+
+.card {
+  background-color: var(--white);
+  border: 1px solid #dce4ec;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.footer-text {
+  text-align: center;
+  color: black;
+}
+
+.profile-img {
+  border-radius: 8px;
+  margin-top: 10px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Descendant Selector */
+nav a {
+  color: #0ba5c0;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
